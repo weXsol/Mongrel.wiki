@@ -4,6 +4,13 @@ Welcome to the eXistdb-MongoDB-extension wiki!
 ```xquery
 xquery version "3.0";
 
+(: 
+ : Example: store documents in GridFs
+ : 
+ : Script can be started from eXide
+ : User must be either DBA or in group mongodb 
+ :)
+
 import module namespace gridfs="http://exist-db.org/xquery/gridfs" 
               at "java:org.exist.mongodb.xquery.GridfsModule"; 
 
@@ -25,7 +32,7 @@ return
   gridfs:store($token, "mydatabase", "mycollection", "filename.txt", 
                "text/html", xs:anyURI('http://localhost:8080/exist/')),
                
-   gridfs:store($token, "mydatabase", "mycollection", "exide.png", 
+  gridfs:store($token, "mydatabase", "mycollection", "exide.png", 
                (), util:binary-doc("/db/apps/eXide/resources/images/exide.png")),            
               
   gridfs:close($token)

@@ -11,10 +11,13 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb 
  :)
 
+import module namespace mongodb="http://exist-db.org/xquery/mongodb" 
+              at "java:org.exist.mongodb.xquery.MongodbModule"; 
+
 import module namespace gridfs="http://exist-db.org/xquery/gridfs" 
               at "java:org.exist.mongodb.xquery.GridfsModule"; 
 
-let $token := gridfs:connect("mongodb://miniserver.local")
+let $token := mongodb:connect("mongodb://miniserver.local")
 return
 (
   gridfs:store($token, "mydatabase", "mycollection", "filename.txt", 
@@ -35,7 +38,7 @@ return
   gridfs:store($token, "mydatabase", "mycollection", "exide.png", 
                (), util:binary-doc("/db/apps/eXide/resources/images/exide.png")),            
               
-  gridfs:close($token)
+  mongodb:close($token)
 )
 ```
 
@@ -49,11 +52,14 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb 
  :)
 
+import module namespace mongodb="http://exist-db.org/xquery/mongodb" 
+              at "java:org.exist.mongodb.xquery.MongodbModule"; 
+
 import module namespace gridfs="http://exist-db.org/xquery/gridfs" 
               at "java:org.exist.mongodb.xquery.GridfsModule"; 
  
 (:  connect :)            
-let $token := gridfs:connect("mongodb://miniserver.local")
+let $token := mongodb:connect("mongodb://miniserver.local")
 
 (:  store document :)
 let $result := gridfs:store($token, "mydatabase", "mycollection", "exide.png", 

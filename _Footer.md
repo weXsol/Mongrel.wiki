@@ -1,1 +1,1 @@
-![](http://upload.wikimedia.org/wikipedia/en/e/eb/MongoDB_Logo.png)
+![](http://info.mongodb.com/rs/mongodb/images/MongoDB_Logo_Full.png)

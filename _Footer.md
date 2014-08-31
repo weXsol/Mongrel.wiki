@@ -1,0 +1,1 @@
+![](http://upload.wikimedia.org/wikipedia/en/e/eb/MongoDB_Logo.png)

@@ -18,10 +18,9 @@ let $result := gridfs:store($token, "mydatabase", "mycollection",
 
 (:  get object id from stored document :)
 let $id := $result//id
+let $data := gridfs:get-findone-by-objectid($token, "mydatabase", 
+                                    "mycollection", $id, true())
 return
   (: stream document to user :)
-  response:stream-binary(
-       gridfs:get-findone-by-objectid($token, "mydatabase",                                            
-                       "mycollection", $id, true()), 
-                "image/png", 'exide.png')
+  response:stream-binary($data, "image/png", 'exide.png')
 ```

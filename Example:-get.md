@@ -1,4 +1,4 @@
-```
+```xquery
 xquery version "3.0";
 
 import module namespace mongodb="http://exist-db.org/xquery/mongodb" 

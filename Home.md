@@ -5,7 +5,7 @@ The purpose of the extension is to enhance the integration possibilities of eXis
 - MongoDB
 - [GridFS](GridFS)
 
-# Current implementation status
+# Implementation status
 - MongoDb
  * login/logoff 
 - GridFS

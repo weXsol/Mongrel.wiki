@@ -14,27 +14,27 @@ import module namespace mongodb="http://exist-db.org/xquery/mongodb"
 import module namespace gridfs="http://exist-db.org/xquery/gridfs" 
               at "java:org.exist.mongodb.xquery.GridfsModule"; 
 
-let $token := mongodb:connect("mongodb://miniserver.local")
+let $mongodbClientId := mongodb:connect("mongodb://miniserver.local")
 return
 (
-  gridfs:store($token, "mydatabase", "mycollection", "filename.txt", 
+  gridfs:store($mongodbClientId, "mydatabase", "mycollection", "filename.txt", 
                "plain/text", "this is the content"),
 
-  gridfs:store($token, "mydatabase", "mycollection", "build.xml", 
+  gridfs:store($mongodbClientId, "mydatabase", "mycollection", "build.xml", 
                "application/xml", doc("/db/apps/dashboard/build.xml")),
 
-  gridfs:store($token, "mydatabase", "mycollection", "Readme.txt", 
+  gridfs:store($mongodbClientId, "mydatabase", "mycollection", "Readme.txt", 
                "plain/text", util:binary-doc("/db/apps/dashboard/Readme.md")),  
 
-  gridfs:store($token, "mydatabase", "mycollection", "filename.txt", 
+  gridfs:store($mongodbClientId, "mydatabase", "mycollection", "filename.txt", 
                (), util:binary-doc("/db/apps/dashboard/Readme.md")),
 
-  gridfs:store($token, "mydatabase", "mycollection", "filename.txt", 
+  gridfs:store($mongodbClientId, "mydatabase", "mycollection", "filename.txt", 
                "text/html", xs:anyURI('http://localhost:8080/exist/')),
 
-  gridfs:store($token, "mydatabase", "mycollection", "exide.png", 
+  gridfs:store($mongodbClientId, "mydatabase", "mycollection", "exide.png", 
                (), util:binary-doc("/db/apps/eXide/resources/images/exide.png")),            
 
-  mongodb:close($token)
+  mongodb:close($mongodbClientId)
 )
 ```

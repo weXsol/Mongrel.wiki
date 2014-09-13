@@ -1,1 +1,0 @@
-![](http://info.mongodb.com/rs/mongodb/images/MongoDB_Logo_Full.png)

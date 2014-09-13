@@ -13,7 +13,7 @@ From [Wikipedia](http://en.wikipedia.org/wiki/MongoDB)
 Summarising
 > GridFS is a specification to store files with a simple API. MongodDB provides an implementation for this specification.
 
-References
+# References
 - [GridFS reference](http://docs.mongodb.org/manual/reference/gridfs/)
 - [Grid FS](http://www.slideshare.net/chrisjpowers/grid-fs) - by Chris Powers
 - [When to use GridFS?](http://blog.mongodirector.com/when-to-use-gridfs/) - MongoDirector

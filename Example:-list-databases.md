@@ -8,8 +8,8 @@ import module namespace gridfs="http://exist-db.org/xquery/gridfs"
               at "java:org.exist.mongodb.xquery.GridfsModule"; 
  
 (:  connect :)            
-let $token := mongodb:connect("mongodb://miniserver.local")
+let $mongodbClientId := mongodb:connect("mongodb://miniserver.local")
 
 return
-    mongodb:list-databases($token)
+    mongodb:list-databases($mongodbClientId)
 ```

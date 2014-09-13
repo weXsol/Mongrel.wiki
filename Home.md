@@ -1,8 +1,11 @@
-Welcome to the eXistdb-MongoDB-extension wiki!
+# Introduction
+The purpose of the extension is to enhance the integration possibilities of eXist-db into a corporate (NoSQL) context. 
 
-Current status:
-- login/logoff to database
-- list buckets in database
-- list documents in bucket
-- get/stream documents 
-- store/delete/list documents
+# Current implementation status
+- MongoDb
+ * login/logoff 
+- GridFS
+ * list buckets 
+ * list documents 
+ * get/stream documents 
+ * store/delete/list documents

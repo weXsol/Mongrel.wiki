@@ -1,3 +1,4 @@
+```xquery
 xquery version "3.0";
 
 (:
@@ -48,3 +49,4 @@ return
         (: Close connection :)
         mongodb:close($mongodbClientId)
     )
+```

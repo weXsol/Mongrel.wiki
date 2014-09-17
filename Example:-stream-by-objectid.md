@@ -1,33 +1,37 @@
 ``` xquery
 xquery version "3.0";
 
-(: 
- : Example: store retrieve document in GridFs
+(:
+ : Example: stream document from mongodb
+ :
+ : Script must be stored in database.
  : 
- : Script must be called via REST interface
- : User must be either DBA or in group mongodb 
+ : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb="http://exist-db.org/xquery/mongodb" 
-              at "java:org.exist.mongodb.xquery.MongodbModule"; 
+import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+                at "java:org.exist.mongodb.xquery.MongodbModule";
 
-import module namespace gridfs="http://exist-db.org/xquery/gridfs" 
-              at "java:org.exist.mongodb.xquery.GridfsModule"; 
+import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+                at "java:org.exist.mongodb.xquery.GridfsModule";
 
-(:  connect :)            
-let $mongodbClientId := mongodb:connect("mongodb://miniserver.local")
+let $mongoUrl   := "mongodb://miniserver.local"
+let $database   := "mydatabase"
+let $collection := "mycollection"
 
-(:  store document :)
-let $result := gridfs:store($mongodbClientId, "mydatabase", "mycollection", 
+(: connect to mongodb :)
+let $mongodbClientId := mongodb:connect($mongoUrl)
+
+(: store document into mongodb :)
+let $result := gridfs:store($mongodbClientId, $database, $collection, 
                  "exide.png", (), 
                  util:binary-doc("/db/apps/eXide/resources/images/exide.png"))
 
-(:  get object id from stored document :)
+(: get object id from stored document :)
 let $id := $result//id
-return
-  (: stream document to user :)
-  gridfs:stream-findone-by-objectid($mongodbClientId, "mydatabase", 
-                                    "mycollection", 
-                                    $id, false())
 
+(: stream data directly from mongodb :)
+return
+    gridfs:stream-findone-by-objectid($mongodbClientId, $database, 
+                                      $collection, $id, true())
 ```

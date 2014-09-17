@@ -1,19 +1,31 @@
 ``` xquery
 xquery version "3.0";
 
-import module namespace mongodb="http://exist-db.org/xquery/mongodb" 
-              at "java:org.exist.mongodb.xquery.MongodbModule"; 
+(:
+ : Example: remove all documents from GridFS
+ :
+ : Script can be started from eXide
+ : User must be either DBA or in group mongodb
+ :)
 
-import module namespace gridfs="http://exist-db.org/xquery/gridfs" 
-              at "java:org.exist.mongodb.xquery.GridfsModule"; 
+import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+                at "java:org.exist.mongodb.xquery.MongodbModule";
 
-let $mongodbClientId := mongodb:connect("mongodb://miniserver.local")
-let $database := "mydatabase" 
-let $bucket := "mycollection"
+import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+                at "java:org.exist.mongodb.xquery.GridfsModule";
+
+let $mongoUrl   := "mongodb://miniserver.local"
+let $database   := "mydatabase"
+let $collection := "mycollection"
+
+(: connect to mongodb :)
+let $mongodbClientId := mongodb:connect($mongoUrl)
 
 return
-    for $objectid in gridfs:list-documents($mongodbClientId, $database, $bucket)//id/text()
-    let $nop := gridfs:remove-by-objectid($mongodbClientId, $database, $bucket, $objectid)
+    (: iterate over all document ids :)
+    for $objectid in gridfs:list-documents($mongodbClientId, $database, $collection)//id/text()
+    
     return
-        $objectid
+       (: delete document and report id :)
+       ( gridfs:remove-by-objectid($mongodbClientId, $database, $collection, $objectid), $objectid )
 ```

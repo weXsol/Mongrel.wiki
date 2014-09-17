@@ -1,5 +1,3 @@
-# What is GridFS?
-
 From the [manual](http://docs.mongodb.org/manual/core/gridfs/):
 
 > GridFS is a specification for storing and retrieving files that exceed the BSON-document size limit of 16MB. Instead of storing a file in a single document, GridFS divides a file into parts, or chunks, and stores each of those chunks as a separate document.

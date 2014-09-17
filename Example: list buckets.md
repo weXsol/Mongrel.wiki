@@ -1,17 +1,25 @@
 ``` xquery
-(:
-  Show all buckets for all databases in a mongodb instance
-:)
 xquery version "3.0";
 
-import module namespace mongodb="http://exist-db.org/xquery/mongodb" 
-              at "java:org.exist.mongodb.xquery.MongodbModule"; 
+(:
+ : Example: list all buckets in mongodb
+ :
+ : Script can be run in eXide
+ : 
+ : User must be either DBA or in group mongodb
+ :)
 
-import module namespace gridfs="http://exist-db.org/xquery/gridfs" 
-              at "java:org.exist.mongodb.xquery.GridfsModule"; 
+import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+                at "java:org.exist.mongodb.xquery.MongodbModule";
 
-(:  connect :)            
-let $mongodbClientId := mongodb:connect("mongodb://miniserver.local")
+import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+                at "java:org.exist.mongodb.xquery.GridfsModule";
+
+let $mongoUrl   := "mongodb://miniserver.local"
+
+(: connect to mongodb :)
+let $mongodbClientId := mongodb:connect($mongoUrl)
+
 
 return
     for $db in mongodb:list-databases($mongodbClientId)

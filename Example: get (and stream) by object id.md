@@ -2,7 +2,7 @@
 xquery version "3.0";
 
 (:
- : Example: retrieve document streaming from mongodb
+ : Example: retrieve document from mongodb, stream result
  :
  : Script must be stored in database.
  : 

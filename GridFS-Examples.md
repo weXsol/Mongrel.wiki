@@ -147,8 +147,7 @@ let $objectid := gridfs:store($mongodbClientId, $database, $bucket,
                  util:binary-doc("/db/apps/eXide/resources/images/exide.png"))
 
 (: get retrieve data from database :)
-let $data := gridfs:get-by-objectid($mongodbClientId, $database, 
-                                    $bucket, $objectid, true())
+let $data := gridfs:get-by-objectid($mongodbClientId, $database, $bucket, $objectid, true())
 return
   (: stream document to user :)
   response:stream-binary($data, "image/png", 'exide.png')
@@ -187,8 +186,7 @@ let $objectid := gridfs:store($mongodbClientId, $database, $bucket,
 
 (: stream data directly from mongodb :)
 return
-    gridfs:stream-by-objectid($mongodbClientId, $database, 
-                                      $bucket, $objectid, false())
+    gridfs:stream-by-objectid($mongodbClientId, $database, $bucket, $objectid, false())
 ```
 
 

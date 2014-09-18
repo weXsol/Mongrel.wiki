@@ -17,13 +17,13 @@ import module namespace gridfs = "http://exist-db.org/xquery/gridfs"
 
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
-let $collection := "mycollection"
+let $bucket     := "mybucket"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)
 
 (: store document into mongodb :)
-let $result := gridfs:store($mongodbClientId, $database, $collection, 
+let $result := gridfs:store($mongodbClientId, $database, $bucket, 
                  "exide.png", (), 
                  util:binary-doc("/db/apps/eXide/resources/images/exide.png"))
 
@@ -31,7 +31,7 @@ let $result := gridfs:store($mongodbClientId, $database, $collection,
 let $id := $result//id
 
 (: get retrieve data from database :)
-let $data := gridfs:get-findone-by-objectid($mongodbClientId, $database, 
+let $data := gridfs:get-findone-by-objectid($mongodbClientId, $bucket, 
                                     $collection, $id, true())
 return
   (: stream document to user :)

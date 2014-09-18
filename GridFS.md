@@ -11,6 +11,6 @@ The GridFS extension can be used as following:
 - As external storage medium for (large) non XML documents 
  - in eXist-db nonXML documents are stored as normal files in the filesystem. Drawbacks of this medium are e.g. longer time of the backup/restore process, scalability (max. inodes on some filesystems), performance (e.g. virus scanner).
 
- - share (large) non XML documents with 2 or more  eXist-db instances
+- Share (large) (non) XML documents with 2 or more  eXist-db instances ("store once")
 
  

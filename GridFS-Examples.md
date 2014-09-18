@@ -228,5 +228,8 @@ return
     
     return
        (: delete document and report id :)
-       ( gridfs:remove-by-objectid($mongodbClientId, $database, $collection, $bucket), $objectid )
+       ( 
+          gridfs:remove-by-objectid($mongodbClientId, $database, $collection, $bucket), 
+          $objectid 
+       )   
 ```

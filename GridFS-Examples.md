@@ -191,6 +191,44 @@ return
                                       $bucket, $id, false())
 ```
 
+
+## Get document properties
+
+```xquery
+xquery version "3.0";
+
+(:
+ : Example: retrieve document from mongodb, stream result
+ :
+ : Script must be stored in database.
+ : 
+ : User must be either DBA or in group mongodb
+ :)
+
+import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+                at "java:org.exist.mongodb.xquery.MongodbModule";
+
+import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+                at "java:org.exist.mongodb.xquery.GridfsModule";
+
+let $mongoUrl   := "mongodb://miniserver.local"
+let $database   := "mydatabase"
+let $bucket     := "mybucket"
+
+(: connect to mongodb :)
+let $mongodbClientId := mongodb:connect($mongoUrl)
+
+(: store document into mongodb :)
+let $objectid := gridfs:store($mongodbClientId, $database, $bucket, 
+                    "build.xml", "application/xml",
+                     doc("/db/apps/dashboard/build.xml"))
+
+return
+  (: report properties :)
+  gridfs:properties-by-objectid($mongodbClientId, $database, $bucket, $objectid)
+```
+
+
 ## Remove files
 
 ``` xquery

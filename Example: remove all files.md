@@ -16,7 +16,7 @@ import module namespace gridfs = "http://exist-db.org/xquery/gridfs"
 
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
-let $bucket     := "bucket"
+let $bucket     := "mybucket"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)

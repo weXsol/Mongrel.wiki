@@ -16,33 +16,33 @@ import module namespace gridfs = "http://exist-db.org/xquery/gridfs"
 
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
-let $collection := "mycollection"
+let $bucket     := "mybucket"
 
 let $mongodbClientId := mongodb:connect($mongoUrl)
 return
     (
         (: Store text fragment as document :)
-        gridfs:store($mongodbClientId, $database, $collection, 
+        gridfs:store($mongodbClientId, $database, $bucket, 
                      "filename.txt", "plain/text", 
                      "this is the content"),
                      
         (: Store XML document as XML doocument :)
-        gridfs:store($mongodbClientId, $database, $collection, 
+        gridfs:store($mongodbClientId, $database, $bucket, 
                     "build.xml", "application/xml",
                      doc("/db/apps/dashboard/build.xml")),
                      
         (: Store nonXML document as document :)
-        gridfs:store($mongodbClientId, $database, $collection, 
+        gridfs:store($mongodbClientId, $database, $bucket, 
                      "Readme.txt", "plain/text",
                      util:binary-doc("/db/apps/dashboard/Readme.md")),
                      
         (: Store URL-content as HTML file :)
-        gridfs:store($mongodbClientId, $database, $collection, 
+        gridfs:store($mongodbClientId, $database, $bucket, 
                     "filename.html", "text/html",
                      xs:anyURI('http://localhost:8080/exist/')),
                      
         (: Store nonXML document, determine mimetype automagically :)
-        gridfs:store($mongodbClientId, $database, $collection, 
+        gridfs:store($mongodbClientId, $database, $bucket, 
                      "exide.png", (),
                      util:binary-doc("/db/apps/eXide/resources/images/exide.png")),
                      

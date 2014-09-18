@@ -142,15 +142,12 @@ let $bucket     := "mybucket"
 let $mongodbClientId := mongodb:connect($mongoUrl)
 
 (: store document into mongodb :)
-let $result := gridfs:store($mongodbClientId, $database, $bucket, 
+let $id := gridfs:store($mongodbClientId, $database, $bucket, 
                  "exide.png", (), 
                  util:binary-doc("/db/apps/eXide/resources/images/exide.png"))
 
-(: get object id from stored document :)
-let $id := $result//id
-
 (: get retrieve data from database :)
-let $data := gridfs:get-by-objectid($mongodbClientId, $bucket, 
+let $data := gridfs:get-by-objectid($mongodbClientId, $database, 
                                     $bucket, $id, true())
 return
   (: stream document to user :)
@@ -184,17 +181,14 @@ let $bucket     := "mybucket"
 let $mongodbClientId := mongodb:connect($mongoUrl)
 
 (: store document into mongodb :)
-let $result := gridfs:store($mongodbClientId, $database, $bucket, 
+let $id := gridfs:store($mongodbClientId, $database, $bucket, 
                  "exide.png", (), 
                  util:binary-doc("/db/apps/eXide/resources/images/exide.png"))
-
-(: get object id from stored document :)
-let $id := $result//id
 
 (: stream data directly from mongodb :)
 return
     gridfs:stream-by-objectid($mongodbClientId, $database, 
-                                      $bucket, $id, true())
+                                      $bucket, $id, false())
 ```
 
 ## Remove files
@@ -228,5 +222,5 @@ return
     
     return
        (: delete document and report id :)
-       gridfs:remove-by-objectid($mongodbClientId, $database, $collection, $bucket)
+       gridfs:remove-by-objectid($mongodbClientId, $database, $bucket, $objectid)
 ```

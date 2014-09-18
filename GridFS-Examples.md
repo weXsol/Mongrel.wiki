@@ -150,7 +150,7 @@ let $result := gridfs:store($mongodbClientId, $database, $bucket,
 let $id := $result//id
 
 (: get retrieve data from database :)
-let $data := gridfs:get-findone-by-objectid($mongodbClientId, $bucket, 
+let $data := gridfs:get-by-objectid($mongodbClientId, $bucket, 
                                     $collection, $id, true())
 return
   (: stream document to user :)
@@ -193,7 +193,7 @@ let $id := $result//id
 
 (: stream data directly from mongodb :)
 return
-    gridfs:stream-findone-by-objectid($mongodbClientId, $database, 
+    gridfs:stream-by-objectid($mongodbClientId, $database, 
                                       $bucket, $id, true())
 ```
 
@@ -228,8 +228,5 @@ return
     
     return
        (: delete document and report id :)
-       ( 
-          gridfs:remove-by-objectid($mongodbClientId, $database, $collection, $bucket), 
-          $objectid 
-       )   
+       gridfs:remove-by-objectid($mongodbClientId, $database, $collection, $bucket)
 ```

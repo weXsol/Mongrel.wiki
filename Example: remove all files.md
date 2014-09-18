@@ -16,16 +16,16 @@ import module namespace gridfs = "http://exist-db.org/xquery/gridfs"
 
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
-let $collection := "mycollection"
+let $bucket     := "bucket"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)
 
 return
     (: iterate over all document ids :)
-    for $objectid in gridfs:list-documents($mongodbClientId, $database, $collection)//id/text()
+    for $objectid in gridfs:list-documents($mongodbClientId, $database, $bucket)//id/text()
     
     return
        (: delete document and report id :)
-       ( gridfs:remove-by-objectid($mongodbClientId, $database, $collection, $objectid), $objectid )
+       ( gridfs:remove-by-objectid($mongodbClientId, $database, $collection, $bucket), $objectid )
 ```

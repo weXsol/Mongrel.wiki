@@ -151,7 +151,7 @@ let $id := $result//id
 
 (: get retrieve data from database :)
 let $data := gridfs:get-by-objectid($mongodbClientId, $bucket, 
-                                    $collection, $id, true())
+                                    $bucket, $id, true())
 return
   (: stream document to user :)
   response:stream-binary($data, "image/png", 'exide.png')

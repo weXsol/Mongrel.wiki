@@ -88,7 +88,8 @@ return
 xquery version "3.0";
 
 (:
- : Example: Count documents in collection
+ : Example: Count documents in collection, optionally
+ :          filter with query
  : 
  : User must be either DBA or in group mongodb
  :)
@@ -99,10 +100,15 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
 let $collection := "mycollection"
+let $query := "{name: 'MongoDB'}"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)
 
+(: two options :)
 return
-    mongodb:count-documents($mongodbClientId, $database, $collection)
+    (
+        mongodb:count-documents($mongodbClientId, $database, $collection),
+        mongodb:count-documents($mongodbClientId, $database, $collection, $query)
+    )
 ```

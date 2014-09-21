@@ -107,8 +107,8 @@ let $mongodbClientId := mongodb:connect($mongoUrl)
 
 (: two options :)
 return
-    (
-        mongodb:count-documents($mongodbClientId, $database, $collection),
-        mongodb:count-documents($mongodbClientId, $database, $collection, $query)
-    )
+(
+   mongodb:count-documents($mongodbClientId, $database, $collection),
+   mongodb:count-documents($mongodbClientId, $database, $collection, $query)
+)
 ```

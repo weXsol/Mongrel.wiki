@@ -99,7 +99,6 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
 let $collection := "mycollection"
-let $query := "{name: 'MongoDB'}"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)

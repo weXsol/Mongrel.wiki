@@ -105,7 +105,7 @@ let $query := "{name: 'MongoDB'}"
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)
 
-(: two options :)
+(: two functions :)
 return
 (
    mongodb:count-documents($mongodbClientId, $database, $collection),

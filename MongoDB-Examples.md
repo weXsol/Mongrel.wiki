@@ -39,15 +39,15 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
 let $collection := "mycollection"
-let $content := '{
-   "name" : "MongoDB",
-   "type" : "database",
-   "count" : 1,
-   "info" : {
-               x : 203,
-               y : 102
-             }
-}'
+let $content    := '{
+                      "name" : "MongoDB",
+                      "type" : "database",
+                      "count" : 1,
+                      "info" : {
+                                 x : 203,
+                                 y : 102
+                               }
+                    }'
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)
@@ -73,7 +73,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
 let $collection := "mycollection"
-let $query := "{name: 'MongoDB'}"
+let $query      := "{name: 'MongoDB'}"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)
@@ -100,7 +100,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 let $mongoUrl   := "mongodb://miniserver.local"
 let $database   := "mydatabase"
 let $collection := "mycollection"
-let $query := "{name: 'MongoDB'}"
+let $query      := "{name: 'MongoDB'}"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)

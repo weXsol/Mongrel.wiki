@@ -11,21 +11,17 @@ The GridFS extension can be used as following:
  - E.g. buffer/cache of results of queries
 
 # XQuery functions
-There are some [Examples](GridFS-Examples).
+There are some ready to go [Examples](GridFS-Examples) available.
 
+List all buckets in database 
 ```xquery
 gridfs:list-buckets($mongodbClientId as xs:string, $database as xs:string) as xs:string*
 ```
 
+Retrieve document from GridFS by filename ([API](http://api.mongodb.org/java/current/com/mongodb/gridfs/GridFS.html#findOne(java.lang.String)))
 ```xquery
 gridfs:get-by-filename($mongodbClientId as xs:string, $database as xs:string, 
                        $bucket as xs:string, $filename as xs:string, 
-                       $forceBinary as xs:boolean) as item()
-```
-
-```xquery
-gridfs:get-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
-                       $bucket as xs:string, $objectid as xs:string, 
                        $forceBinary as xs:boolean) as item()
 ```
 
@@ -35,23 +31,33 @@ gridfs:stream-by-filename($mongodbClientId as xs:string, $database as xs:string,
                           $as-attachment as xs:boolean) as empty()
 ```
 
+Retrieve document from GridFS by objectid ([API](http://api.mongodb.org/java/current/com/mongodb/gridfs/GridFS.html#findOne(org.bson.types.ObjectId)))
+```xquery
+gridfs:get-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
+                       $bucket as xs:string, $objectid as xs:string, 
+                       $forceBinary as xs:boolean) as item()
+```
+
 ```xquery
 gridfs:stream-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
                           $bucket as xs:string, $objectid as xs:string, 
                           $as-attachment as xs:boolean) as empty()
 ````
 
+Store document ([API](http://api.mongodb.org/java/current/com/mongodb/gridfs/GridFS.html#createFile(java.io.InputStream, java.lang.String)))
 ```xquery
 gridfs:store($mongodbClientId as xs:string, $database as xs:string, 
              $bucket as xs:string, $filename as xs:string,
              $contentType as xs:string, $content as item()) as xs:string
 ```
 
+Get document properties and metadata as XML fragment
 ```xquery
 gridfs:properties-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
                              $bucket as xs:string, $objectid as xs:string) as element()
 ```
 
+Remove document from GridFS ([API](http://api.mongodb.org/java/current/com/mongodb/gridfs/GridFS.html#remove(com.mongodb.DBObject)))
 ```xquery
 gridfs:remove-by-filename($mongodbClientId as xs:string, $database as xs:string, 
                           $bucket as xs:string, $filename as xs:string) as xs:string()
@@ -61,5 +67,4 @@ gridfs:remove-by-filename($mongodbClientId as xs:string, $database as xs:string,
 gridfs:remove-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
                           $bucket as xs:string, $objectid as xs:string) as xs:string()
 ```
-
 

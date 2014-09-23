@@ -7,4 +7,5 @@ A short introduction on GridFS is available on [What is MongoDB](What-is-MongoDB
  - output can be directly used in Javascript modules
 
 # XQuery functions
-ToDO
+
+[Examples](MongoDB-Examples)

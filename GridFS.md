@@ -10,4 +10,6 @@ The GridFS extension can be used as following:
 - As storage medium for XML documents/fragments outside eXist-db
  - E.g. buffer/cache of results of queries
 
+# XQuery functions
+ToDO
  

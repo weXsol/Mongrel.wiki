@@ -15,12 +15,12 @@ mongodb:connect($url as xs:string) as xs:string
 ```
 
 Close Mongodb connection ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#close()))
-```
+```xquery
 mongodb:close($mongodbClientId as xs:string)
 ```
 
 Get sequence of existing mongoclientIDs
-```
+```xquery
 mongodb:list-mongodb-clientids() as xs:string*
 ```
 
@@ -30,7 +30,7 @@ mongodb:list-databases($mongodbClientId as xs:string)
 ```
 
 List collections in database ([API](http://api.mongodb.org/java/current/com/mongodb/DB.html#getCollectionNames()))
-```
+```xquery
 mongodb:list-collections($mongodbClientId as xs:string, $database as xs:string)
 ```
 

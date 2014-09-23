@@ -25,7 +25,7 @@ gridfs:get-by-filename($mongodbClientId as xs:string, $database as xs:string,
 
 ```xquery
 gridfs:get-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
-                       $bucket as xs:string, $filename as xs:string, 
+                       $bucket as xs:string, $objectid as xs:string, 
                        $forceBinary as xs:boolean) as item()
 ```
 
@@ -37,13 +37,29 @@ gridfs:stream-by-filename($mongodbClientId as xs:string, $database as xs:string,
 
 ```xquery
 gridfs:stream-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
-                          $bucket as xs:string, $filename as xs:string, 
+                          $bucket as xs:string, $objectid as xs:string, 
                           $as-attachment as xs:boolean) as empty()
 ````
 
 ```xquery
 gridfs:store($mongodbClientId as xs:string, $database as xs:string, 
-                       $bucket as xs:string, $filename as xs:string,
-                       $contentType as xs:string, $content as item()) as xs:string
+             $bucket as xs:string, $filename as xs:string,
+             $contentType as xs:string, $content as item()) as xs:string
 ```
- 
+
+```xquery
+gridfs:properties-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
+                             $bucket as xs:string, $objectid as xs:string) as element()
+```
+
+```xquery
+gridfs:remove-by-filename($mongodbClientId as xs:string, $database as xs:string, 
+                          $bucket as xs:string, $filename as xs:string) as xs:string()
+```
+
+```xquery
+gridfs:remove-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
+                          $bucket as xs:string, $objectid as xs:string) as xs:string()
+```
+
+

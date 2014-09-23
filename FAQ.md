@@ -1,6 +1,6 @@
 **Reuse of the client**
 
-A GridFS operation could be done my opening a connection, execute a function with the  $mongodbClientId and close the connection. The [MongoDB java driver](http://docs.mongodb.org/ecosystem/drivers/java-concurrency/), which is used under the hood, is efficient with reusing and caching database connections:
+A GridFS operation could be performed by opening a connection, execute a function with the  $mongodbClientId and finally close the connection. The [MongoDB java driver](http://docs.mongodb.org/ecosystem/drivers/java-concurrency/), which is used under the hood, is efficient with reusing and caching database connections. An example:
 
 ```
 let $mongodbClientId := mongodb:connect($mongoUrl)
@@ -8,7 +8,8 @@ grifd:function($mongodbClientId, ...., ....)
 mongodb:close($mongodbClientId)
 ```
 
-The drawback is that the ```$mongoUrl``` (potententially containing username/password information) needs to be copied or re-used in each xquery script.
+The drawback of this approach is that the ```$mongoUrl``` (potententially containing username/password and configuration information) needs to be copied or re-used in each xquery script.
 
-Fortunately the ```$mongodbClientId```, which is essentially a reference to a configured connection, can be shared across query-scripts in the database. The ```$mongodbClientId``` can be stored as a value in a document in the database. 
-Since **eXist-2.2** it is possible to define scripts that can be executed automatically during eXist-db startup. CHeck ```conf.xml``` for details. 
+Fortunately the ```$mongodbClientId```, which is essentially a reference to a configured connection, can be shared across query-scripts in the database. The ```$mongodbClientId``` can be stored as a value in a document in the database and be used by each xquery.
+
+Tip: Since **eXist-2.2** it is execute scripts automatically during eXist-db startup. Check ```conf.xml``` for details. 

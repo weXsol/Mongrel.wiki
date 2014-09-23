@@ -1,1 +1,0 @@
-![MongoDB](https://upload.wikimedia.org/wikipedia/en/thumb/e/eb/MongoDB_Logo.png/240px-MongoDB_Logo.png)  ![eXist-db](http://exist-db.org/exist/apps/homepage/resources/img/existdb.gif)

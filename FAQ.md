@@ -15,4 +15,5 @@ Tip: Since **eXist-2.2** it is execute scripts automatically during eXist-db sta
 
 ###Bucket vs Collection
 In MongoDB, documents are (logically) stored in collections, compare this to storing files in directories on a filesystem.
+
 In GridFS, documents are distributed over buckets, which are not collections, but.... Under the hood for GridFS two collections are used for each bucket: one for file information and one to store file fragments. See [MongoDB manual]( http://docs.mongodb.org/manual/core/gridfs/#gridfs-collections).

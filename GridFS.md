@@ -11,5 +11,10 @@ The GridFS extension can be used as following:
  - E.g. buffer/cache of results of queries
 
 # XQuery functions
-[Examples](GridFS-Examples)
+There are some [Examples](GridFS-Examples).
+
+```xquery
+gridfs:get-by-filename($mongodbClientId as xs:string, $database as xs:string, $bucket as xs:string, $filename as xs:string, $forceBinary as xs:boolean)
+gridfs:get-by-objectid($mongodbClientId as xs:string, $database as xs:string, $bucket as xs:string, $filename as xs:string, $forceBinary as xs:boolean)
+```
  

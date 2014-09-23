@@ -1,6 +1,6 @@
 # Introduction
 
-A short introduction on GridFS is available on [What is GridFS](What-is-GridFS-%3F)
+A short introduction on GridFS is available on [What is GridFS](What-is-GridFS%3F)
 
 # Use cases
 

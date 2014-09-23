@@ -24,23 +24,23 @@ Get sequence of existing mongoclientIDs
 mongodb:list-mongodb-clientids() as xs:string*
 ```
 
-List database names
+List database names ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#getDatabaseNames()))
 ```xquery
 mongodb:list-databases($mongodbClientId as xs:string)
 ```
 
-List collections in database
+List collections in database ([API](http://api.mongodb.org/java/current/com/mongodb/DB.html#getCollectionNames()))
 ```
 mongodb:list-collections($mongodbClientId as xs:string, $database as xs:string)
 ```
 
-Insert JSON document
+Insert JSON document ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#insert(com.mongodb.DBObject...)))
 ```xquery
 mongodb:insert($mongodbClientId as xs:string, $database as xs:string, 
                $collection as xs:string, $content as xs:string) as xs:string
 ```
 
-Query JSON documents
+Query JSON documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#find(com.mongodb.DBObject)))
 ```xquery
 mongodb:query($mongodbClientId as xs:string, $database as xs:string, 
               $collection as xs:string, $query as xs:string) as xs:string

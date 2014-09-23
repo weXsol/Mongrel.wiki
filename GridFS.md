@@ -14,7 +14,36 @@ The GridFS extension can be used as following:
 There are some [Examples](GridFS-Examples).
 
 ```xquery
-gridfs:get-by-filename($mongodbClientId as xs:string, $database as xs:string, $bucket as xs:string, $filename as xs:string, $forceBinary as xs:boolean)
-gridfs:get-by-objectid($mongodbClientId as xs:string, $database as xs:string, $bucket as xs:string, $filename as xs:string, $forceBinary as xs:boolean)
+gridfs:list-buckets($mongodbClientId as xs:string, $database as xs:string) as xs:string*
+```
+
+```xquery
+gridfs:get-by-filename($mongodbClientId as xs:string, $database as xs:string, 
+                       $bucket as xs:string, $filename as xs:string, 
+                       $forceBinary as xs:boolean) as item()
+```
+
+```xquery
+gridfs:get-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
+                       $bucket as xs:string, $filename as xs:string, 
+                       $forceBinary as xs:boolean) as item()
+```
+
+```xquery
+gridfs:stream-by-filename($mongodbClientId as xs:string, $database as xs:string, 
+                          $bucket as xs:string, $filename as xs:string, 
+                          $as-attachment as xs:boolean) as empty()
+```
+
+```xquery
+gridfs:stream-by-objectid($mongodbClientId as xs:string, $database as xs:string, 
+                          $bucket as xs:string, $filename as xs:string, 
+                          $as-attachment as xs:boolean) as empty()
+````
+
+```xquery
+gridfs:store($mongodbClientId as xs:string, $database as xs:string, 
+                       $bucket as xs:string, $filename as xs:string,
+                       $contentType as xs:string, $content as item()) as xs:string
 ```
  

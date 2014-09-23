@@ -5,3 +5,6 @@ A short introduction on GridFS is available on [What is MongoDB](What-is-MongoDB
 - Storage and retrieval of JSON documents
 - Querying JSON data objects in mongodb
  - output can be directly used in Javascript modules
+
+# XQuery functions
+ToDO

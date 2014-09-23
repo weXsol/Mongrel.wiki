@@ -7,5 +7,52 @@ A short introduction on GridFS is available on [What is MongoDB](What-is-MongoDB
  - output can be directly used in Javascript modules
 
 # XQuery functions
+There are some ready to go [examples](MongoDB-Examples) available.
 
-[Examples](MongoDB-Examples)
+Connect to MongoDB ([URL](http://api.mongodb.org/java/current/com/mongodb/MongoClientURI.html))
+```xquery
+mongodb:connect($url as xs:string) as xs:string
+```
+
+Close Mongodb connection ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#close()))
+```
+mongodb:close($mongodbClientId as xs:string)
+```
+
+Get sequence of existing mongoclientIDs
+```
+mongodb:list-mongodb-clientids() as xs:string*
+```
+
+List database names
+```xquery
+mongodb:list-databases($mongodbClientId as xs:string)
+```
+
+List collections in database
+```
+mongodb:list-collections($mongodbClientId as xs:string, $database as xs:string)
+```
+
+Insert JSON document
+```xquery
+mongodb:insert($mongodbClientId as xs:string, $database as xs:string, 
+               $collection as xs:string, $content as xs:string) as xs:string
+```
+
+Query JSON documents
+```xquery
+mongodb:query($mongodbClientId as xs:string, $database as xs:string, 
+              $collection as xs:string, $query as xs:string) as xs:string
+```
+
+Count documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#count(com.mongodb.DBObject)))
+```xquery
+mongodb:count-documents($mongodbClientId as xs:string, $database as xs:string, 
+                        $collection as xs:string) as xs:int
+```
+
+```xquery
+mongodb:count-documents($mongodbClientId as xs:string, $database as xs:string, 
+                        $collection as xs:string, $query as xs:string) as xs:int
+```

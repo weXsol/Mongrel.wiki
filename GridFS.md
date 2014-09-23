@@ -11,5 +11,5 @@ The GridFS extension can be used as following:
  - E.g. buffer/cache of results of queries
 
 # XQuery functions
-ToDO
+[Examples](GridFS-Examples)
  

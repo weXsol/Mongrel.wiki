@@ -5,8 +5,9 @@ A short introduction on GridFS is available on [What is GridFS](What-is-GridFS-%
 # Use cases
 
 ## MongoDB
-- Storage and Retrievalof JSON documents
-- Querying JSON data in mongodb, use output directly in Javascript modules
+- Storage and retrieval of JSON documents
+- Querying JSON data objects in mongodb
+ - output can be directly used in Javascript modules
 
 ## GridFS
 The GridFS extension can be used as following:

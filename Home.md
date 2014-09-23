@@ -2,7 +2,7 @@
 The purpose of the extension is to enhance the integration possibilities of eXist-db into a corporate (NoSQL) context. 
 
 # Extension features
-- MongoDB
+- [MongoDB](MongoDB)
 - [GridFS](GridFS)
 
 # Implementation status

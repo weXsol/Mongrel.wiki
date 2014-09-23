@@ -1,10 +1,7 @@
 # Introduction
-
 A short introduction on GridFS is available on [What is GridFS](What-is-GridFS%3F)
 
 # Use cases
-
-## GridFS
 The GridFS extension can be used as following:
 
 - As external storage medium for (large) non XML documents 

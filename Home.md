@@ -5,7 +5,7 @@ The purpose of the extension is to enhance the integration possibilities of eXis
 
 # Extension features
 - [MongoDB](MongoDB) - Querying JSON
-- [GridFS](GridFS) - Store / Retrieve arbitrary documents
+- [GridFS](GridFS) - Store / Retrieve documents with arbitrary content and sizes
 
 # Implementation status
 - MongoDb

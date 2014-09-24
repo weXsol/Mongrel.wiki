@@ -11,7 +11,7 @@ The drawback of this approach is that the ```$mongoUrl``` (potententially contai
 
 Fortunately the ```$mongodbClientId```, which is essentially a reference to a configured connection, can be shared across query-scripts in the database. The ```$mongodbClientId``` can be stored as a value in a document in the database and be used by each xquery.
 
-Tip: Since **eXist-2.2** it is execute scripts automatically during eXist-db startup. Check ```conf.xml``` for details. 
+Tip: Since **eXist-2.2** it is possible to execute scripts automatically during eXist-db startup. Check ```conf.xml``` for details. 
 
 ###Bucket vs Collection
 In MongoDB, documents are (logically) stored in collections, compare this to storing files in directories on a filesystem.

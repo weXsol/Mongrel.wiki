@@ -11,7 +11,7 @@ The purpose of the extension is to enhance the integration possibilities of eXis
 The current status of the extension is probably 'beta' or at least 'pre-release' or 'pre-production' (to cover myself).
 
 ### MongoDB functions
-Most features are now implemented: '''store''', '''find'', but also ```eval``` & ```command`` which can be used to query data server side.
+Most features are now implemented: ```store```, ```find```, but also ```eval``` & ```command``` which can be used to query data server side.
 
 To be discussed: the need to add functions that potentially can delete data in MongoDB. In my opinion these kind of actions should be done with a different toolset. Store, Retrieve and uery should be sufficient to make a nice application.
 

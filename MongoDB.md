@@ -9,6 +9,12 @@ A short introduction on GridFS is available on [What is MongoDB](What-is-MongoDB
 # XQuery functions
 There are some ready to go [examples](MongoDB-Examples) available.
 
+Module import
+```xquery
+import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+                at "java:org.exist.mongodb.xquery.MongodbModule";
+```
+
 Connect to MongoDB ([URL](http://api.mongodb.org/java/current/com/mongodb/MongoClientURI.html))
 ```xquery
 mongodb:connect($url as xs:string) as xs:string

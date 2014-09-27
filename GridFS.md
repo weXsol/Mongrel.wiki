@@ -13,6 +13,12 @@ The GridFS extension can be used as following:
 # XQuery functions
 There are some ready to go [examples](GridFS-Examples) available.
 
+Module import
+```xquery
+import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+                at "java:org.exist.mongodb.xquery.GridfsModule";
+```
+
 List all buckets in database 
 ```xquery
 gridfs:list-buckets($mongodbClientId as xs:string, $database as xs:string) as xs:string*

@@ -168,9 +168,7 @@ return
 xquery version "3.0";
 
 (:
- : Example: retrieve document from mongodb, stream result
- :
- : Script must be stored in database.
+ : Example: retrieve properties from document in mongodb
  : 
  : User must be either DBA or in group mongodb
  :)

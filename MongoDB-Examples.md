@@ -142,8 +142,8 @@ return
 ```
 
 ## Execute serverside script
-Features and limitations are described on http://docs.mongodb.org/manual/reference/command/eval/;
-The example is taken from the manual as well.
+Features and limitations are described on [Manual](http://docs.mongodb.org/manual/reference/command/eval/) ; The example is taken from the manual as well.
+
 ``` xquery
 xquery version "3.0";
 

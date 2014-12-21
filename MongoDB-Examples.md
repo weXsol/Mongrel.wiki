@@ -183,3 +183,28 @@ mongodb:eval($mongodbClientId, $database,
     (: Parameters :)
     ("eliot", 5)   )
 ```
+
+## Execute server command
+
+```xquery
+xquery version "3.0";
+
+(:
+ : Example: Execute command on server
+ : 
+ : User must be either DBA or in group mongodb
+ :)
+
+
+import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+                at "java:org.exist.mongodb.xquery.MongodbModule";
+
+let $mongoUrl   := "mongodb://miniserver.local"
+let $database   := "db"
+
+(: connect to mongodb :)
+let $mongodbClientId := mongodb:connect($mongoUrl)
+
+return
+    mongodb:command($mongodbClientId, $database, '{ buildInfo: 1 }' )
+```

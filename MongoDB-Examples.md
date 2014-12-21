@@ -140,3 +140,35 @@ return
    mongodb:count-documents($mongodbClientId, $database, $collection, $query)
 )
 ```
+
+## Execute serverside script
+Features and limitations are described on http://docs.mongodb.org/manual/reference/command/eval/;
+The example is taken from the manual as well.
+``` xquery
+xquery version "3.0";
+
+import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+                at "java:org.exist.mongodb.xquery.MongodbModule";
+
+let $mongoUrl   := "mongodb://miniserver.local"
+let $database   := "mydatabase"
+
+(: connect to mongodb :)
+let $mongodbClientId := mongodb:connect($mongoUrl)
+
+return
+mongodb:eval($mongodbClientId, $database, 
+    'function(name, incAmount ) {
+    
+    var doc = db.myCollection.findOne( { name : name } );
+    
+    doc = doc || { name : name , num : 0 , total : 0 , avg : 0 };
+    
+    doc.num++;
+    doc.total += incAmount;
+    doc.avg = doc.total / doc.num;
+    
+    db.myCollection.save( doc );
+    return doc.num;  }', 
+    ("eliot", 5) )
+```

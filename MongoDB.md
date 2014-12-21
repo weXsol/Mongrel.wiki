@@ -68,7 +68,7 @@ Run serverside javascript
 mongodb:eval($mongodbClientId as xs:string, $database as xs:string, $query as xs:string, $params as item()* )
 ```
 
-Execute 
+Execute server command
 ```xquery
-mongodb:command($mongodbClientId as xs:string, $database as xs:string, $command as xs:string,)
+mongodb:command($mongodbClientId as xs:string, $database as xs:string, $command as xs:string)
 ```

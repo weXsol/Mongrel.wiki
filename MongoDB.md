@@ -62,3 +62,13 @@ mongodb:count-documents($mongodbClientId as xs:string, $database as xs:string,
 mongodb:count-documents($mongodbClientId as xs:string, $database as xs:string, 
                         $collection as xs:string, $query as xs:string) as xs:int
 ```
+
+Run serverside javascript
+```xquery
+mongodb:eval($mongodbClientId as xs:string, $database as xs:string, $query as xs:string, $params as item()* )
+```
+
+Execute 
+```xquery
+mongodb:command($mongodbClientId as xs:string, $database as xs:string, $command as xs:string,)
+```

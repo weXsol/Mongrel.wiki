@@ -37,13 +37,15 @@ mongodb:list-databases($mongodbClientId as xs:string)
 
 List collections in database ([API](http://api.mongodb.org/java/current/com/mongodb/DB.html#getCollectionNames()))
 ```xquery
-mongodb:list-collections($mongodbClientId as xs:string, $database as xs:string)
+mongodb:list-collections($mongodbClientId as xs:string, 
+                         $database as xs:string)
 ```
 
 Insert JSON document ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#insert(com.mongodb.DBObject...)))
 ```xquery
 mongodb:insert($mongodbClientId as xs:string, $database as xs:string, 
-               $collection as xs:string, $content as xs:string) as xs:string
+               $collection as xs:string, 
+               $content as xs:string) as xs:string
 ```
 
 Query JSON documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#find(com.mongodb.DBObject)))
@@ -54,21 +56,25 @@ mongodb:query($mongodbClientId as xs:string, $database as xs:string,
 
 Count documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#count(com.mongodb.DBObject)))
 ```xquery
-mongodb:count-documents($mongodbClientId as xs:string, $database as xs:string, 
+mongodb:count-documents($mongodbClientId as xs:string, 
+                        $database as xs:string, 
                         $collection as xs:string) as xs:int
 ```
 
 ```xquery
 mongodb:count-documents($mongodbClientId as xs:string, $database as xs:string, 
-                        $collection as xs:string, $query as xs:string) as xs:int
+                        $collection as xs:string, 
+                        $query as xs:string) as xs:int
 ```
 
 Run serverside javascript
 ```xquery
-mongodb:eval($mongodbClientId as xs:string, $database as xs:string, $query as xs:string, $params as item()* )
+mongodb:eval($mongodbClientId as xs:string, $database as xs:string, 
+             $query as xs:string, $params as item()* ) as xs:string
 ```
 
 Execute server command
 ```xquery
-mongodb:command($mongodbClientId as xs:string, $database as xs:string, $command as xs:string)
+mongodb:command($mongodbClientId as xs:string, $database as xs:string, 
+                $command as xs:string) as xs:string
 ```

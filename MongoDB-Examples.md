@@ -147,6 +147,13 @@ Features and limitations are described on [Manual](http://docs.mongodb.org/manua
 ``` xquery
 xquery version "3.0";
 
+(:
+ : Example: Execute javascript on server with provided parameters.
+ : 
+ : User must be either DBA or in group mongodb
+ :)
+
+
 import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
@@ -158,6 +165,8 @@ let $mongodbClientId := mongodb:connect($mongoUrl)
 
 return
 mongodb:eval($mongodbClientId, $database, 
+
+    (: Javascript :)
     'function(name, incAmount ) {
     
     var doc = db.myCollection.findOne( { name : name } );
@@ -169,6 +178,8 @@ mongodb:eval($mongodbClientId, $database,
     doc.avg = doc.total / doc.num;
     
     db.myCollection.save( doc );
-    return doc.num;  }', 
-    ("eliot", 5) )
+    return doc;  }', 
+    
+    (: Parameters :)
+    ("eliot", 5)   )
 ```

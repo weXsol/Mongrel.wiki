@@ -4,4 +4,4 @@
 
 * Via the URL passed to ```mongodb:connect($url)``` a large number of configuration items can be passed. For more details verify the [Java Driver API documentation](http://api.mongodb.org/java/current/com/mongodb/MongoClientURI.html)
 
-* Install one of the two Netbeans mongo drivers ([MongoNB](http://plugins.netbeans.org/plugin/50647/mongonb), [NBMongo](http://plugins.netbeans.org/plugin/52638/nbmongo)) for easy access (browse/query) through the data.
+* Install a Netbeans mongo driver ([MongoNB](http://plugins.netbeans.org/plugin/50647/mongonb), [NBMongo](http://plugins.netbeans.org/plugin/52638/nbmongo)) for easy access (browse/query) to the data.

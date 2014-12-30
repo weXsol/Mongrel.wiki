@@ -1,5 +1,5 @@
 # Introduction
-A short introduction on GridFS is available on [What is MongoDB](What-is-MongoDB%3F).
+A short introduction on MongoDB is available on [What is MongoDB](What-is-MongoDB%3F).
 
 # Use cases
 - Storage and retrieval of JSON documents

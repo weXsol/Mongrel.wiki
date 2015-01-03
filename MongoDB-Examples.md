@@ -105,7 +105,7 @@ let $query      := "{name: 'MongoDB'}"
 let $mongodbClientId := mongodb:connect($mongoUrl)
 
 return
-    mongodb:query($mongodbClientId, $database, $collection, $query)
+    mongodb:find($mongodbClientId, $database, $collection, $query)
 ```
 
 ## Count documents

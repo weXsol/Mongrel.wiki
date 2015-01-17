@@ -68,7 +68,7 @@ mongodb:count-documents($mongodbClientId as xs:string,
                         $query as xs:string) as xs:int
 ```
 
-Run serverside javascript (See [Manual](http://docs.mongodb.org/manual/reference/command/eval/))
+Run serverside javascript (See [Manual](http://docs.mongodb.org/manual/reference/command/eval/),[Test](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/eval.xql))
 ```xquery
 mongodb:eval($mongodbClientId as xs:string, $database as xs:string, 
              $query as xs:string, $params as item()* ) as xs:string

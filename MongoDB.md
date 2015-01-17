@@ -45,7 +45,7 @@ Insert JSON document ([API](http://api.mongodb.org/java/current/com/mongodb/DBCo
 ```xquery
 mongodb:insert($mongodbClientId as xs:string, $database as xs:string, 
                $collection as xs:string, 
-               $content as xs:string) as xs:string
+               $content as xs:string*) as xs:string
 ```
 
 Query JSON documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#find(com.mongodb.DBObject)))

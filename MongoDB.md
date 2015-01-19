@@ -50,8 +50,8 @@ mongodb:insert($mongodbClientId as xs:string, $database as xs:string,
 
 Query JSON documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#find(com.mongodb.DBObject)))
 ```xquery
-mongodb:query($mongodbClientId as xs:string, $database as xs:string, 
-              $collection as xs:string, $query as xs:string) as xs:string
+mongodb:find($mongodbClientId as xs:string, $database as xs:string, 
+             $collection as xs:string, $query as xs:string) as xs:string
 ```
 
 Count documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#count(com.mongodb.DBObject)))

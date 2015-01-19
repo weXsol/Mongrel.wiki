@@ -15,7 +15,7 @@ Most features are now implemented: ```store```, ```find```, but also ```eval``` 
 
 To be discussed: the need to add functions that potentially can delete data in MongoDB. In my opinion these kind of actions should be done with a different toolset. Store, Retrieve and uery should be sufficient to make a nice application.
 
-All of the functions are documented in eXist-db but are not yet visible in eXide (bug?). The sunction signatures are self explaining and documented in this Wiki.
+All of the functions are documented in eXist-db but are not yet visible in eXide (bug?). The function signatures are self explaining and documented in this Wiki.
 
 ### GridFS
 A full set of XQuery extension functions is available to manage and use documents that are stored in GridFS.

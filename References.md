@@ -2,3 +2,7 @@
 * [The Little MongoDB Book](https://github.com/karlseguin/the-little-mongodb-book)
 * [The MongoDB manual](http://docs.mongodb.org/manual/)
 * [The MongoDB Java API](https://api.mongodb.org/java/current/)
+
+# Community
+* [A preview of XQuery 3.1's JSON support in eXist](http://joewiz.org/2015/01/18/a-preview-of-xquery-3.1s-json-support-in-exist/)
+* [XQjson](https://github.com/joewiz/xqjson)

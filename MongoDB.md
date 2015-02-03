@@ -98,6 +98,7 @@ mongodb:aggregate($mongodbClientId as xs:string, $database as xs:string,
 
 ### Map-reduce
 ```xquery
+See [manual](http://docs.mongodb.org/manual/core/map-reduce/), [API](https://api.mongodb.org/java/2.13/com/mongodb/DBCollection.html#mapReduce-java.lang.String-java.lang.String-java.lang.String-com.mongodb.MapReduceCommand.OutputType-com.mongodb.DBObject-com.mongodb.ReadPreference-) and [tests](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/map-reduce.xql).
 mongodb:map-reduce($mongodbClientId as xs:string, $database as xs:string, 
                    $collection as xs:string,  $map as xs:string
                    $reduce as xs:string, $output-target as xs:string, 

@@ -1,5 +1,7 @@
 ## List all databases
 
+Please check [the tests](https://github.com/dizzzz/Mongrel/tree/master/java/test/src/org/exist/mongodb/test) for more (complete) examples.
+
 ```xquery
 xquery version "3.0";
 

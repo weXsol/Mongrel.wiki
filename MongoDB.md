@@ -68,13 +68,15 @@ mongodb:count($mongodbClientId as xs:string,
                         $query as xs:string) as xs:int
 ```
 
-### Run serverside javascript (See [Manual](http://docs.mongodb.org/manual/reference/command/eval/),[Test](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/eval.xql))
+### Run serverside javascript 
+See [Manual](http://docs.mongodb.org/manual/reference/command/eval/) and [tests](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/eval.xql).
 ```xquery
 mongodb:eval($mongodbClientId as xs:string, $database as xs:string, 
              $query as xs:string, $params as item()* ) as xs:string
 ```
 
-### Execute server command (See [Manual](http://docs.mongodb.org/manual/reference/command/))
+### Execute server command 
+See [Manual](http://docs.mongodb.org/manual/reference/command/))
 ```xquery
 mongodb:command($mongodbClientId as xs:string, $database as xs:string, 
                 $command as xs:string) as xs:string
@@ -87,6 +89,7 @@ mongodb:drop($mongodbClientId as xs:string, $database as xs:string,
 ```
 
 ### Aggregate
+See [manual](http://docs.mongodb.org/manual/core/aggregation-pipeline/), [API](https://api.mongodb.org/java/2.13/com/mongodb/DBCollection.html#aggregate-java.util.List-) and [tests](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/aggregate.xql).
 ```xquery
 mongodb:aggregate($mongodbClientId as xs:string, $database as xs:string, 
                   $collection as xs:string,  $pipelineas xs:string*) 

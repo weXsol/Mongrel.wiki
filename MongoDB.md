@@ -9,52 +9,52 @@ A short introduction on MongoDB is available on [What is MongoDB](What-is-MongoD
 # XQuery functions
 There are some ready to go [examples](MongoDB-Examples) available.
 
-Module import
+### Module import
 ```xquery
 import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 ```
 
-Connect to MongoDB ([URL](http://api.mongodb.org/java/current/com/mongodb/MongoClientURI.html))
+### Connect to MongoDB ([URL](http://api.mongodb.org/java/current/com/mongodb/MongoClientURI.html))
 ```xquery
 mongodb:connect($url as xs:string) as xs:string
 ```
 
-Close Mongodb connection ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#close()))
+### Close Mongodb connection ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#close()))
 ```xquery
 mongodb:close($mongodbClientId as xs:string)
 ```
 
-Get sequence of existing mongoclientIDs
+### Get sequence of existing mongoclientIDs
 ```xquery
 mongodb:list-mongodb-clientids() as xs:string*
 ```
 
-List database names ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#getDatabaseNames()))
+### List database names ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#getDatabaseNames()))
 ```xquery
 mongodb:list-databases($mongodbClientId as xs:string)
 ```
 
-List collections in database ([API](http://api.mongodb.org/java/current/com/mongodb/DB.html#getCollectionNames()))
+### List collections in database ([API](http://api.mongodb.org/java/current/com/mongodb/DB.html#getCollectionNames()))
 ```xquery
 mongodb:list-collections($mongodbClientId as xs:string, 
                          $database as xs:string)
 ```
 
-Insert JSON document ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#insert(com.mongodb.DBObject...)))
+### Insert JSON document ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#insert(com.mongodb.DBObject...)))
 ```xquery
 mongodb:insert($mongodbClientId as xs:string, $database as xs:string, 
                $collection as xs:string, 
                $content as xs:string*) as xs:string
 ```
 
-Query JSON documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#find(com.mongodb.DBObject)))
+### Query JSON documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#find(com.mongodb.DBObject)))
 ```xquery
 mongodb:find($mongodbClientId as xs:string, $database as xs:string, 
              $collection as xs:string, $query as xs:string) as xs:string
 ```
 
-Count documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#count(com.mongodb.DBObject)))
+### Count documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#count(com.mongodb.DBObject)))
 ```xquery
 mongodb:count-documents($mongodbClientId as xs:string, 
                         $database as xs:string, 
@@ -68,13 +68,13 @@ mongodb:count-documents($mongodbClientId as xs:string,
                         $query as xs:string) as xs:int
 ```
 
-Run serverside javascript (See [Manual](http://docs.mongodb.org/manual/reference/command/eval/),[Test](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/eval.xql))
+### Run serverside javascript (See [Manual](http://docs.mongodb.org/manual/reference/command/eval/),[Test](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/eval.xql))
 ```xquery
 mongodb:eval($mongodbClientId as xs:string, $database as xs:string, 
              $query as xs:string, $params as item()* ) as xs:string
 ```
 
-Execute server command (See [Manual](http://docs.mongodb.org/manual/reference/command/))
+### Execute server command (See [Manual](http://docs.mongodb.org/manual/reference/command/))
 ```xquery
 mongodb:command($mongodbClientId as xs:string, $database as xs:string, 
                 $command as xs:string) as xs:string

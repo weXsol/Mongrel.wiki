@@ -82,13 +82,15 @@ mongodb:command($mongodbClientId as xs:string, $database as xs:string,
 
 ### Drop collection
 ```xquery
-mongodb:drop($mongodbClientId as xs:string, $database as xs:string, $collection as xs:string) as xs:string
+mongodb:drop($mongodbClientId as xs:string, $database as xs:string, 
+             $collection as xs:string) as xs:string
 ```
 
 ### Aggregate
 ```xquery
 mongodb:aggregate($mongodbClientId as xs:string, $database as xs:string, 
-                   $collection as xs:string,  $pipelineas xs:string*) as xs:string+
+                  $collection as xs:string,  $pipelineas xs:string*) 
+                  as xs:string+
 ```
 
 ### Map-reduce

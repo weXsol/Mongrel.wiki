@@ -79,3 +79,22 @@ mongodb:eval($mongodbClientId as xs:string, $database as xs:string,
 mongodb:command($mongodbClientId as xs:string, $database as xs:string, 
                 $command as xs:string) as xs:string
 ```
+
+### Drop collection
+```xquery
+mongodb:drop($mongodbClientId as xs:string, $database as xs:string, $collection as xs:string) as xs:string
+```
+
+### Aggregate
+```xquery
+mongodb:aggregate($mongodbClientId as xs:string, $database as xs:string, 
+                   $collection as xs:string,  $pipelineas xs:string*) as xs:string+
+```
+
+### Map-reduce
+```xquery
+mongodb:map-reduce($mongodbClientId as xs:string, $database as xs:string, 
+                   $collection as xs:string,  $map as xs:string
+                   $reduce as xs:string, $output-target as xs:string, 
+                   $output-type as xs:string, $query as xs:string ) as xs:string+
+```

@@ -98,3 +98,10 @@ mongodb:map-reduce($mongodbClientId as xs:string, $database as xs:string,
                    $reduce as xs:string, $output-target as xs:string, 
                    $output-type as xs:string, $query as xs:string ) as xs:string+
 ```
+
+### TODO
+```xquery
+mongodb:save()
+mongodb:update()
+mongodb:group()
+```

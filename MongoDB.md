@@ -57,15 +57,15 @@ mongodb:find($mongodbClientId as xs:string, $database as xs:string,
 ### Count documents ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#count(com.mongodb.DBObject)))
 ```xquery
 mongodb:count($mongodbClientId as xs:string, 
-                        $database as xs:string, 
-                        $collection as xs:string) as xs:int
+               $database as xs:string, 
+               $collection as xs:string) as xs:int
 ```
 
 ```xquery
 mongodb:count($mongodbClientId as xs:string, 
-                        $database as xs:string, 
-                        $collection as xs:string, 
-                        $query as xs:string) as xs:int
+              $database as xs:string, 
+              $collection as xs:string, 
+              $query as xs:string) as xs:int
 ```
 
 ### Run serverside javascript 

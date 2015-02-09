@@ -37,7 +37,8 @@ gridfs:get-by-filename($mongodbClientId as xs:string,
 ```xquery
 gridfs:stream-by-filename($mongodbClientId as xs:string, 
                           $database as xs:string, 
-                          $bucket as xs:string, $filename as xs:string, 
+                          $bucket as xs:string, 
+                          $filename as xs:string, 
                           $as-attachment as xs:boolean) as empty()
 ```
 

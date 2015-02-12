@@ -19,7 +19,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)
@@ -43,7 +43,7 @@ xquery version "3.0";
 import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 
 (: connect to mongodb :)
@@ -67,7 +67,7 @@ xquery version "3.0";
 import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 let $collection := "mycollection"
 let $content    := '{
@@ -101,7 +101,7 @@ xquery version "3.0";
 import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 let $collection := "mycollection"
 let $query      := "{name: 'MongoDB'}"
@@ -128,7 +128,7 @@ xquery version "3.0";
 import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 let $collection := "mycollection"
 let $query      := "{name: 'MongoDB'}"
@@ -160,7 +160,7 @@ xquery version "3.0";
 import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 
 (: connect to mongodb :)
@@ -202,7 +202,7 @@ xquery version "3.0";
 import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "db"
 
 (: connect to mongodb :)

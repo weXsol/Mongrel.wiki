@@ -17,7 +17,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 
 (: connect to mongodb :)
 let $mongodbClientId := mongodb:connect($mongoUrl)
@@ -49,7 +49,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 let $bucket     := "mybucket"
 
@@ -106,7 +106,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 let $bucket     := "mybucket"
 
@@ -144,7 +144,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 let $bucket     := "mybucket"
 
@@ -179,7 +179,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 let $bucket     := "mybucket"
 
@@ -215,7 +215,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
-let $mongoUrl   := "mongodb://miniserver.local"
+let $mongoUrl   := "mongodb://localhost"
 let $database   := "mydatabase"
 let $bucket     := "mybucket"
 

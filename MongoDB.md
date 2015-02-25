@@ -68,14 +68,14 @@ mongodb:count($mongodbClientId as xs:string,
               $query as xs:string) as xs:int
 ```
 
-### Run serverside javascript [API](http://api.mongodb.org/java/current/com/mongodb/DB.html#eval-java.lang.String-java.lang.Object...-)
+### Run serverside javascript ([API](http://api.mongodb.org/java/current/com/mongodb/DB.html#eval-java.lang.String-java.lang.Object...-))
 See [Manual](http://docs.mongodb.org/manual/reference/command/eval/) and [tests](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/eval.xql).
 ```xquery
 mongodb:eval($mongodbClientId as xs:string, $database as xs:string, 
              $query as xs:string, $params as item()* ) as xs:string
 ```
 
-### Execute server command [API](http://api.mongodb.org/java/current/com/mongodb/DB.html#command-com.mongodb.DBObject-)
+### Execute server command ([API](http://api.mongodb.org/java/current/com/mongodb/DB.html#command-com.mongodb.DBObject-))
 See [Manual](http://docs.mongodb.org/manual/reference/command/)
 ```xquery
 mongodb:command($mongodbClientId as xs:string, $database as xs:string, 
@@ -88,7 +88,7 @@ mongodb:drop($mongodbClientId as xs:string, $database as xs:string,
              $collection as xs:string) as xs:string
 ```
 
-### Aggregate [API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#aggregate-java.util.List-) 
+### Aggregate ([API](http://api.mongodb.org/java/current/com/mongodb/DBCollection.html#aggregate-java.util.List-) )
 See [manual](http://docs.mongodb.org/manual/core/aggregation-pipeline/) and [tests](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/aggregate.xql).
 ```xquery
 mongodb:aggregate($mongodbClientId as xs:string, $database as xs:string, 
@@ -96,7 +96,7 @@ mongodb:aggregate($mongodbClientId as xs:string, $database as xs:string,
                   as xs:string+
 ```
 
-### Map-reduce [API](https://api.mongodb.org/java/2.13/com/mongodb/DBCollection.html#mapReduce-java.lang.String-java.lang.String-java.lang.String-com.mongodb.MapReduceCommand.OutputType-com.mongodb.DBObject-com.mongodb.ReadPreference-)
+### Map-reduce ([API](https://api.mongodb.org/java/2.13/com/mongodb/DBCollection.html#mapReduce-java.lang.String-java.lang.String-java.lang.String-com.mongodb.MapReduceCommand.OutputType-com.mongodb.DBObject-com.mongodb.ReadPreference-))
 See [manual](http://docs.mongodb.org/manual/core/map-reduce/) and [tests](/dizzzz/Mongrel/blob/master/java/test/src/org/exist/mongodb/test/map-reduce.xql).
 ```xquery
 mongodb:map-reduce($mongodbClientId as xs:string, $database as xs:string, 

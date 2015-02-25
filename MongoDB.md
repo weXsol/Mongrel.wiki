@@ -20,7 +20,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
 mongodb:connect($url as xs:string) as xs:string
 ```
 
-### Close Mongodb connection ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#close()))
+### Close Mongodb connection ([API](http://api.mongodb.org/java/current/com/mongodb/Mongo.html#close--))
 ```xquery
 mongodb:close($mongodbClientId as xs:string)
 ```

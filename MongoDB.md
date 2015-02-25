@@ -15,7 +15,7 @@ import module namespace mongodb = "http://exist-db.org/xquery/mongodb"
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 ```
 
-### Connect to MongoDB ([URL](http://api.mongodb.org/java/current/com/mongodb/MongoClientURI.html))
+### Connect to MongoDB ([API](http://api.mongodb.org/java/current/com/mongodb/MongoClient.html#MongoClient-com.mongodb.MongoClientURI-),[URL](http://api.mongodb.org/java/current/com/mongodb/MongoClientURI.html))
 ```xquery
 mongodb:connect($url as xs:string) as xs:string
 ```

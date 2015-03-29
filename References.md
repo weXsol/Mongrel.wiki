@@ -1,3 +1,7 @@
+# EXpath 
+
+* [MongoDB Module](http://expath.org/spec/mongo) EXPath Working Draft 
+
 # Some essential reads
 * [The Little MongoDB Book](https://github.com/karlseguin/the-little-mongodb-book)
 * [The MongoDB manual](http://docs.mongodb.org/manual/)

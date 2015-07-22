@@ -11,10 +11,10 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo/" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+import module namespace gridfs = "http://expath.org/ns/mongo/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -43,10 +43,10 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo/" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+import module namespace gridfs = "http://expath.org/ns/mongo/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -100,10 +100,10 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo/" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+import module namespace gridfs = "http://expath.org/ns/mongo/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -138,10 +138,10 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo/" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+import module namespace gridfs = "http://expath.org/ns/mongo/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -173,10 +173,10 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo/" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+import module namespace gridfs = "http://expath.org/ns/mongo/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -209,10 +209,10 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo/" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
-import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+import module namespace gridfs = "http://expath.org/ns/mongo/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 
 let $mongoUrl   := "mongodb://localhost"

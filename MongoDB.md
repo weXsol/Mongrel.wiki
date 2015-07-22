@@ -11,7 +11,7 @@ There are some ready to go [examples](MongoDB-Examples) available.
 
 ### Module import
 ```xquery
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 ```
 

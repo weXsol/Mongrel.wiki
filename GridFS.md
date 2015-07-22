@@ -15,7 +15,7 @@ There are some ready to go [examples](GridFS-Examples) available.
 
 Module import
 ```xquery
-import module namespace gridfs = "http://exist-db.org/xquery/gridfs" 
+import module namespace gridfs = "http://expath.org/ns/mongo/gridfs" 
                 at "java:org.exist.mongodb.xquery.GridfsModule";
 ```
 
@@ -91,4 +91,3 @@ gridfs:remove-by-objectid($mongodbClientId as xs:string,
                           $bucket as xs:string, 
                           $objectid as xs:string) as xs:string()
 ```
-

@@ -15,7 +15,7 @@ xquery version "3.0";
  : 
  : User must be either DBA or in group mongodb
  :)
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
 
@@ -40,7 +40,7 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -64,7 +64,7 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -98,7 +98,7 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -125,7 +125,7 @@ xquery version "3.0";
  : User must be either DBA or in group mongodb
  :)
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -157,7 +157,7 @@ xquery version "3.0";
  :)
 
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
 let $mongoUrl   := "mongodb://localhost"
@@ -199,7 +199,7 @@ xquery version "3.0";
  :)
 
 
-import module namespace mongodb = "http://exist-db.org/xquery/mongodb" 
+import module namespace mongodb = "http://expath.org/ns/mongo" 
                 at "java:org.exist.mongodb.xquery.MongodbModule";
 
 let $mongoUrl   := "mongodb://localhost"

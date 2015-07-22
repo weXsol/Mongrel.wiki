@@ -105,7 +105,7 @@ mongodb:map-reduce($mongodbClientId as xs:string, $database as xs:string,
                    $output-type as xs:string, $query as xs:string ) as xs:string+
 ```
 
-### TODO
+### Implemented but not yet documented
 ```xquery
 mongodb:save()
 mongodb:update()
